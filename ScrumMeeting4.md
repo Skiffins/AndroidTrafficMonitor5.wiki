@@ -1,4 +1,4 @@
-#谭莹莹  
+#黄绮琦  
 1 What did I accomplished since the last Scrum?  
 a.完成了悬浮窗的设计  
 b.对悬浮窗的监听功能完善  
